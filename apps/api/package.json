@@ -1,0 +1,32 @@
+{
+  "name": "@resume-analyzer/api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "build": "prisma generate",
+    "test": "node --test --test-isolation=none",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "verify:local": "node scripts/verify-local.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.8.2",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.9.0",
+    "multer": "^2.0.0",
+    "pdf-parse": "^1.1.1",
+    "pdfkit": "^0.16.0",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": { "nodemon": "^3.1.10", "prisma": "^6.8.2" },
+  "engines": { "node": ">=20" }
+}

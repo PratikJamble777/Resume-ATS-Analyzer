@@ -1,0 +1,15 @@
+Frontend: React, Vite, Tailwind CSS
+Animation: Framer Motion
+Charts: Recharts
+Icons: Lucide React
+Backend: Node.js, Express.js
+Database: MySQL
+ORM: Prisma
+File upload: Multer
+PDF parsing: pdf-parse
+DOCX parsing: Mammoth
+PDF reports: PDFKit
+Validation: Zod
+Security: Helmet, CORS, Express Rate Limit
+Testing: Node.js Test Runner
+Deployment: Vercel, Render, Docker
